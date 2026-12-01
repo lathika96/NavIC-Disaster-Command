@@ -1,0 +1,32 @@
+# Core Runtime & Numerical Computing
+numpy>=1.26.4,<2.1.0
+scipy>=1.13.0
+pandas>=2.2.2
+
+# Computer Vision & Edge Inference Optimization
+opencv-python-headless>=4.10.0.84
+torch>=2.3.1
+ultralytics>=8.3.0
+onnx>=1.16.1
+onnxruntime>=1.19.0
+# Optional on NVIDIA Jetson / CUDA host:
+# tensorrt>=10.2.0
+
+# Geospatial, Remote Sensing & Network Routing
+rasterio>=1.3.10
+pyproj>=3.6.1
+geopandas>=1.0.1
+shapely>=2.0.5
+networkx>=3.3
+osmnx>=1.9.3
+
+# Agentic AI Orchestration & Serialization
+langgraph>=0.2.35
+pydantic>=2.9.0
+
+# Interactive Command Dashboard
+streamlit>=1.38.0
+folium>=0.17.0
+streamlit-folium>=0.22.0
+pydeck>=0.9.1
+plotly>=5.24.0

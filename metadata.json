@@ -1,0 +1,6 @@
+{
+  "name": "NDEM DMSP Command — Agentic Disaster Assessment",
+  "description": "Agentic AI-Powered Disaster Assessment and Emergency Response System aligned with ISRO DMSP and NDEM workflows, featuring edge CV detection, photogrammetric georeferencing within 10m MPE, accessible routing, and 5-agent emergency dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
